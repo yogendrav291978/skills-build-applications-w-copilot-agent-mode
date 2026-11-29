@@ -32,7 +32,7 @@ Record your plan here before editing code.
 
 - Presentation tier decision:Define User model (name, email, fitnessGoal validation)
 - Logic tier decision:POST /api/activities + GET /api/activities
-- Data tier decision:
+- Data tier decision:Run npm test --prefix octofit-tracker/frontend until passing
 - Activity tracking approach:Define Activity model (user, team, type, minutes, points, occurredAt—all required)
 - Team management approach:Define Team model (name, mascot required; members array with ObjectId refs)
 - Leaderboard approach:
