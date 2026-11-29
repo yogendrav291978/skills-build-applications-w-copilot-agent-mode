@@ -35,7 +35,7 @@ Record your plan here before editing code.
 - Data tier decision:Run npm test --prefix octofit-tracker/frontend until passing
 - Activity tracking approach:Define Activity model (user, team, type, minutes, points, occurredAt—all required)
 - Team management approach:Define Team model (name, mascot required; members array with ObjectId refs)
-- Leaderboard approach:
+- Leaderboard approach:Aggregate team points from activities, return ranked list
 - Workout suggestions approach:Define Workout model (title, focus, minutes, difficulty validation)
 
 ## Test plan
